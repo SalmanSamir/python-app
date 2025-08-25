@@ -1,7 +1,7 @@
 import sys
 
 def compute(n: int) -> int:
-    return n * 6
+    return n * 4
 
 def main():
     arg = sys.argv[1] if len(sys.argv) > 1 else "1"
